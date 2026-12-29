@@ -1,0 +1,54 @@
+:root{color:#302f29;background:#f7f4ed url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='164' height='164'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.37 .64' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Cpath fill='%23000' opacity='.115' filter='url(%23n)' d='M0 0h164v164H0z'/%3E%3C/svg%3E");font:100%/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;--sea:#306558;--seal:#ae4b32}
+*{box-sizing:border-box}
+body{margin:auto;width:min(92%,960px);padding-bottom:48px}
+a{color:var(--sea);text-underline-offset:.22em;overflow-wrap:anywhere}
+a:hover,summary:hover{color:var(--seal)}
+:focus-visible{outline:3px solid #b95a31;outline-offset:3px}
+header,nav,footer,.brand,.languages{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+header{padding:24px 0}
+nav,footer{font-size:.95rem;font-weight:550}
+.brand{font:bold 1.55rem Georgia,serif;gap:.48rem;color:#203c40}
+.noteMark{width:3rem}
+header a{text-decoration:none}
+nav{gap:clamp(.7rem,2vw,1.6rem)}
+nav a{color:#544e43;padding:.4rem 0}
+.languages{gap:.32rem}
+.languages a{display:block;padding:.26rem .82rem;border:1px solid #d8d2c5;border-radius:2rem;background:#fffcf6}
+.languages [aria-current]{background:var(--sea);color:white;border-color:var(--sea)}
+#zh{display:none}
+#zh:target{display:block}
+#zh:target ~ #en{display:none}
+section{max-width:774px;margin:auto}
+.intro{padding:clamp(2rem,6vw,4rem) 0 1.5rem}
+small{color:var(--seal);font-weight:650;letter-spacing:.11em;text-transform:uppercase;font-size:.88rem}
+h1,h2{text-wrap:balance}
+h1{font-size:clamp(2.45rem,6vw,4.15rem);line-height:1.14;margin:.35em 0 .45em;letter-spacing:-.035em}
+h2{font-size:clamp(1.3rem,3vw,1.55rem);line-height:1.35;margin:1.55em 0 .5em}
+p{color:#49473f;margin:.4em 0 1em}
+.intro p{font-size:clamp(1.06rem,2vw,1.22rem);max-width:40em;color:#615d52}
+time{font-size:.94rem;color:#656055}
+.policy{background:#fffefaeb;border:1px solid #e2dccc;border-radius:22px;padding:clamp(1.35rem,4vw,3rem);counter-reset:chapter;font-size:1.05rem}
+.policy h2:first-child{margin-top:0}
+.policy h2:before{counter-increment:chapter;content:counter(chapter) ". "}
+.policy p:last-child{margin-bottom:0}
+details{border-top:1px solid #bcc8be}
+summary{cursor:pointer;font-size:1.1rem;font-weight:600;padding:1.1em 0;display:flex;align-items:center;justify-content:space-between;gap:1rem}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";color:var(--seal);font:1.65rem Georgia}
+details[open] summary:after{content:"−"}
+details p{max-width:640px;margin:0 1rem 1.4rem 0}
+aside{background:#e6ecdf;padding:22px 28px;margin:26px 0 40px;border-radius:20px}
+aside h2{margin:0 0 .5em}
+.emailButton{display:inline-flex;align-items:center;gap:.6rem;min-height:44px;padding:.62rem 1.1rem;border-radius:2rem;background:var(--sea);color:#fff;font-weight:600;text-decoration:none}
+.emailButton:before{content:"";width:1.08rem;height:.77rem;border:1.5px solid;border-radius:3px;background:linear-gradient(34deg,transparent 45%,currentColor 46% 54%,transparent 55%) left top/51% 68% no-repeat,linear-gradient(-34deg,transparent 45%,currentColor 46% 54%,transparent 55%) right top/51% 68% no-repeat}
+.emailButton:hover{color:white;background:#214b40}
+footer{border-top:1px solid #bcc8be;padding-top:20px}
+@media(max-width:600px){
+  header{padding:16px 0;gap:.5rem}
+  .brand{font-size:1.25rem;gap:.23rem}
+  .noteMark{width:2.2rem}
+  nav{gap:.7rem;font-size:.9rem}
+  .languages a{padding:.27rem .65rem}
+  aside{padding:20px}
+}
+@media(max-width:370px){nav{width:100%}}
